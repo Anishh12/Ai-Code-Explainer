@@ -1,0 +1,3 @@
+- [x] Update code_explainer.py to use "gemini-2.5-flash" instead of "gemini-1.5-flash"
+- [x] Fix requirements.txt: Change "streamlite" to "streamlit" and add "google-generativeai"
+- [x] Test the fix by running the Streamlit app
